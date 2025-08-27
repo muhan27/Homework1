@@ -1,0 +1,41 @@
+---
+title: "Datascience_1"
+format: html
+editor: visual
+---
+
+## Question
+
+**What do you think being a data scientist is about?**
+
+A: I think being a data scientist requires strong coding and data analysis skills, the ability to combine coding with data analysis, and follow ethical principles, such as not fabricating data.
+
+**What differences/similarities do you see between data scientists and statisticians?**
+
+A: I think both data scientists and statisticians need to collect data, build models, and analyze problems. However, data scientists focus more on coding and big data analysis, while statisticians focus more on modeling and analysis with statistical methods.
+
+**How do you view yourself in relation to these two areas?**
+
+A: As a statistics student, I have learned some statistical methods and also some coding. However, I don't have much experience in solving problems in data science. I still need to continue learning further
+
+## R Code
+
+```{r}
+y <- density(iris$Petal.Width)
+```
+
+```{r}
+# the type of y
+class(y)
+
+# the internal storage mode of y
+typeof(y)
+
+# the internal summary of type, length, and contents
+str(y)
+```
+
+```{r}
+#| echo: false
+plot(y)
+```

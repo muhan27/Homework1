@@ -1,0 +1,23 @@
+[
+  {
+    "objectID": "Datascience1.html",
+    "href": "Datascience1.html",
+    "title": "Datascience_1",
+    "section": "",
+    "text": "What do you think being a data scientist is about?\nA: I think being a data scientist requires strong coding and data analysis skills, the ability to combine coding with data analysis, and follow ethical principles, such as not fabricating data.\nWhat differences/similarities do you see between data scientists and statisticians?\nA: I think both data scientists and statisticians need to collect data, build models, and analyze problems. However, data scientists focus more on coding and big data analysis, while statisticians focus more on modeling and analysis with statistical methods.\nHow do you view yourself in relation to these two areas?\nA: As a statistics student, I have learned some statistical methods and also some coding. However, I don’t have much experience in solving problems in data science. I still need to continue learning further"
+  },
+  {
+    "objectID": "Datascience1.html#question",
+    "href": "Datascience1.html#question",
+    "title": "Datascience_1",
+    "section": "",
+    "text": "What do you think being a data scientist is about?\nA: I think being a data scientist requires strong coding and data analysis skills, the ability to combine coding with data analysis, and follow ethical principles, such as not fabricating data.\nWhat differences/similarities do you see between data scientists and statisticians?\nA: I think both data scientists and statisticians need to collect data, build models, and analyze problems. However, data scientists focus more on coding and big data analysis, while statisticians focus more on modeling and analysis with statistical methods.\nHow do you view yourself in relation to these two areas?\nA: As a statistics student, I have learned some statistical methods and also some coding. However, I don’t have much experience in solving problems in data science. I still need to continue learning further"
+  },
+  {
+    "objectID": "Datascience1.html#r-code",
+    "href": "Datascience1.html#r-code",
+    "title": "Datascience_1",
+    "section": "R Code",
+    "text": "R Code\n\ny &lt;- density(iris$Petal.Width)\n\n\n# the type of y\nclass(y)\n\n[1] \"density\"\n\n# the internal storage mode of y\ntypeof(y)\n\n[1] \"list\"\n\n# the internal summary of type, length, and contents\nstr(y)\n\nList of 8\n $ x         : num [1:512] -0.656 -0.648 -0.64 -0.633 -0.625 ...\n $ y         : num [1:512] 0.00161 0.00178 0.00197 0.00217 0.00239 ...\n $ bw        : num 0.252\n $ n         : int 150\n $ old.coords: logi FALSE\n $ call      : language density.default(x = iris$Petal.Width)\n $ data.name : chr \"iris$Petal.Width\"\n $ has.na    : logi FALSE\n - attr(*, \"class\")= chr \"density\""
+  }
+]
